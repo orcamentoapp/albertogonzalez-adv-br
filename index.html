@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alberto Gonzalez Advocacia — Criminal, Civil, Família e Sucessões | Santos/SP</title>
+<meta name="description" content="Alberto Gonzalez Advocacia, em Santos/SP. Atuação em Direito Criminal, Civil, de Família e Sucessões. Plantão 24 horas e atendimento online.">
+<link rel="canonical" href="https://albertogonzalez.adv.br/">
+<meta name="theme-color" content="#0d0e10">
+<link rel="icon" href="assets/favicon.png">
+<style>
+@font-face{font-family:"Cormorant Garamond";src:url(assets/fonts/cormorant-garamond-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(assets/fonts/cormorant-garamond-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(assets/fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(assets/fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:"Manrope";src:url(assets/fonts/manrope-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:"Manrope";src:url(assets/fonts/manrope-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Manrope";src:url(assets/fonts/manrope-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Manrope";src:url(assets/fonts/manrope-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{
+  --ink:#0d0e10;
+  --ink-2:#15171a;
+  --ink-3:#1d2024;
+  --line:rgba(236,228,214,.12);
+  --ivory:#ece4d6;
+  --ivory-dim:rgba(236,228,214,.62);
+  --paper:#f4efe6;
+  --brass:#b8955a;
+  --brass-2:#d4b47c;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --pad:clamp(20px,5vw,72px);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{background:var(--ink);color:var(--ivory);font-family:var(--sans);font-weight:400;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body.is-loading{overflow:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--brass);color:var(--ink)}
+
+/* grain */
+body::after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:90;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grain 6s steps(8) infinite}
+@keyframes grain{0%,100%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+
+.container{width:100%;max-width:1360px;margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--brass);display:inline-flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor}
+.serif{font-family:var(--serif)}
+em{font-style:italic;color:var(--brass-2)}
+
+/* ---------- preloader ---------- */
+.loader{position:fixed;inset:0;z-index:200;background:var(--ink);display:grid;place-items:center}
+.loader__inner{display:flex;flex-direction:column;align-items:center;gap:28px}
+.loader svg{width:min(200px,46vw);height:auto;overflow:visible}
+.loader .mono-path{fill:rgba(236,228,214,0);stroke:var(--brass-2);stroke-width:1.3;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;stroke-linejoin:round}
+.loader .mono-text{font-family:var(--serif);font-size:44px;fill:var(--ivory);opacity:0;letter-spacing:2px}
+.loader__count{font-size:.75rem;letter-spacing:.3em;color:var(--ivory-dim);font-variant-numeric:tabular-nums}
+.no-js .loader{display:none}
+
+/* ---------- cursor ---------- */
+.cursor{position:fixed;top:0;left:0;width:8px;height:8px;border-radius:50%;background:var(--brass);pointer-events:none;z-index:150;transform:translate(-50%,-50%);mix-blend-mode:difference;transition:width .35s var(--ease),height .35s var(--ease),background .35s}
+.cursor.is-hover{width:56px;height:56px;background:var(--ivory)}
+@media (hover:none),(pointer:coarse){.cursor{display:none}}
+
+/* ---------- header ---------- */
+.header{position:fixed;top:0;left:0;right:0;z-index:100;transition:background .5s,backdrop-filter .5s,border-color .5s,transform .6s var(--ease);border-bottom:1px solid transparent}
+.header.is-scrolled{background:rgba(13,14,16,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.header.is-hidden{transform:translateY(-100%)}
+.header__row{display:flex;align-items:center;justify-content:space-between;height:84px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand__logo{height:62px;width:auto;display:block}
+@media (max-width:980px){.brand__logo{height:46px}}
+.brand__mark{width:42px;height:42px;border:1px solid var(--brass);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:1.1rem;color:var(--brass-2);letter-spacing:1px}
+.brand__name{font-family:var(--serif);font-size:1.25rem;line-height:1;letter-spacing:.02em}
+.brand__name small{display:block;font-family:var(--sans);font-size:.58rem;letter-spacing:.42em;color:var(--ivory-dim);margin-top:5px}
+.nav{display:flex;gap:38px;font-size:.82rem;letter-spacing:.04em}
+.nav a{position:relative;color:var(--ivory-dim);transition:color .3s}
+.nav a::after{content:"";position:absolute;left:0;bottom:-6px;width:100%;height:1px;background:var(--brass);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+.nav a:hover{color:var(--ivory)}
+.nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.header__cta{display:flex;align-items:center;gap:18px}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:11px 20px;border:1px solid var(--line);border-radius:100px;font-size:.78rem;letter-spacing:.06em;transition:border-color .3s,background .3s}
+.pill:hover{border-color:var(--brass);background:rgba(184,149,90,.08)}
+.dot{width:7px;height:7px;border-radius:50%;background:#5fd38d;position:relative}
+.dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:#5fd38d;animation:ping 2s var(--ease) infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(3.2);opacity:0}}
+.burger{display:none;width:44px;height:44px;position:relative}
+.burger span{position:absolute;left:10px;right:10px;height:1px;background:var(--ivory);transition:transform .5s var(--ease),top .5s var(--ease)}
+.burger span:nth-child(1){top:18px}.burger span:nth-child(2){top:26px}
+.menu-open .burger span:nth-child(1){top:22px;transform:rotate(45deg)}
+.menu-open .burger span:nth-child(2){top:22px;transform:rotate(-45deg)}
+.mobile-menu{position:fixed;inset:0;z-index:99;background:var(--ink-2);clip-path:circle(0% at calc(100% - 42px) 42px);transition:clip-path .9s var(--ease);display:flex;flex-direction:column;justify-content:center;padding:var(--pad)}
+.menu-open .mobile-menu{clip-path:circle(150% at calc(100% - 42px) 42px)}
+.mobile-menu a{font-family:var(--serif);font-size:clamp(2.2rem,9vw,3.4rem);line-height:1.25;display:block;opacity:0;transform:translateY(30px);transition:opacity .6s,transform .8s var(--ease)}
+.menu-open .mobile-menu a{opacity:1;transform:none}
+.menu-open .mobile-menu a:nth-child(2){transition-delay:.06s}.menu-open .mobile-menu a:nth-child(3){transition-delay:.12s}.menu-open .mobile-menu a:nth-child(4){transition-delay:.18s}.menu-open .mobile-menu a:nth-child(5){transition-delay:.24s}
+.mobile-menu .mm-foot{margin-top:48px;font-size:.85rem;color:var(--ivory-dim)}
+@media (max-width:980px){.nav,.header__cta .pill{display:none}.burger{display:block}}
+
+/* ---------- buttons ---------- */
+.btn{position:relative;display:inline-flex;align-items:center;gap:14px;padding:19px 30px;border-radius:100px;font-size:.84rem;letter-spacing:.06em;overflow:hidden;isolation:isolate;transition:color .5s var(--ease)}
+.btn--solid{background:var(--brass);color:var(--ink);font-weight:600}
+.btn--solid::before{content:"";position:absolute;inset:0;background:var(--ivory);transform:translateY(101%);border-radius:inherit;transition:transform .6s var(--ease);z-index:-1}
+.btn--solid:hover::before{transform:none}
+.btn--ghost{border:1px solid var(--line)}
+.btn--ghost::before{content:"";position:absolute;inset:0;background:var(--ivory);transform:translateY(101%);transition:transform .6s var(--ease);z-index:-1}
+.btn--ghost:hover{color:var(--ink)}
+.btn--ghost:hover::before{transform:none}
+.btn svg{width:16px;height:16px;transition:transform .5s var(--ease)}
+.btn:hover svg{transform:translateX(4px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:stretch;padding:120px 0 0;overflow:hidden}
+.hero__bg{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.hero__scene{position:absolute;top:0;bottom:0;right:12%;aspect-ratio:1;background:url(assets/justica-fundo.webp) center/cover no-repeat;
+  filter:grayscale(1) sepia(.35) brightness(.55) contrast(1.1) blur(1.5px);opacity:.85;
+  -webkit-mask-image:radial-gradient(ellipse 55% 60% at 50% 45%,#000 40%,transparent 100%);mask-image:radial-gradient(ellipse 55% 60% at 50% 45%,#000 40%,transparent 100%)}
+.hero__shade{position:absolute;inset:0;background:linear-gradient(90deg,#0d0e10 0%,rgba(13,14,16,.9) 25%,rgba(13,14,16,.45) 50%,transparent 68%),linear-gradient(0deg,#0d0e10 0%,transparent 25%)}
+@media (max-width:980px){.hero__scene{top:auto;height:75%;right:auto;left:50%;transform:translateX(-62%)}.hero__shade{background:linear-gradient(180deg,#0d0e10 0%,rgba(13,14,16,.85) 45%,rgba(13,14,16,.2) 70%,#0d0e10 100%)}}
+.hero__glow{position:absolute;width:70vw;height:70vw;max-width:1000px;max-height:1000px;border-radius:50%;background:radial-gradient(circle,rgba(184,149,90,.18),transparent 62%);top:-20%;right:-15%;filter:blur(20px);animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(-8%,10%) scale(1.1)}}
+.hero__lines{position:absolute;inset:0;width:100%;height:100%;opacity:.35}
+.hero__lines path{fill:none;stroke:var(--brass);stroke-width:.6}
+.hero__grid{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(20px,4vw,60px);align-items:end}
+.hero__title{font-family:var(--serif);font-weight:400;font-size:clamp(3.2rem,8.2vw,7.6rem);line-height:.95;letter-spacing:-.02em;margin:28px 0 32px}
+.line-mask{display:block;overflow:hidden;padding-bottom:.08em}
+.line-mask > span{display:inline-block}
+.hero__lead{max-width:520px;color:var(--ivory-dim);font-size:clamp(1rem,1.2vw,1.12rem);font-weight:300}
+.hero__actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:44px}
+.hero__copy{align-self:center;padding-bottom:110px;position:relative;z-index:2}
+.hero__media{position:relative;align-self:end;height:min(82vh,800px);display:flex;justify-content:center;align-items:flex-end;isolation:isolate}
+.hero__art{position:absolute;left:-30%;right:-20%;top:-10%;bottom:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 42% 48% at 62% 40%,rgba(212,180,124,.2),transparent 70%)}
+.duo{position:absolute;bottom:0;right:-6%;height:112%;aspect-ratio:1070/812}
+.duo img{position:absolute;inset:0;width:100%;height:100%}
+.statue{filter:grayscale(1) sepia(.6) brightness(.48) contrast(1.05) blur(1.2px);opacity:.8;
+  -webkit-mask-image:radial-gradient(ellipse 62% 78% at 58% 32%,#000 45%,transparent 100%);mask-image:radial-gradient(ellipse 62% 78% at 58% 32%,#000 45%,transparent 100%)}
+.portrait{transform-origin:50% 100%;
+  -webkit-mask-image:linear-gradient(to bottom,#000 72%,transparent 99%);mask-image:linear-gradient(to bottom,#000 72%,transparent 99%);
+  filter:drop-shadow(0 30px 60px rgba(0,0,0,.5))}
+.float-card{position:absolute;left:-10%;bottom:9%;z-index:3;background:rgba(21,23,26,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;padding:20px 24px;display:flex;gap:16px;align-items:center;max-width:290px}
+.float-card__icon{flex:none;width:46px;height:46px;border-radius:50%;background:rgba(184,149,90,.14);display:grid;place-items:center;color:var(--brass-2)}
+.float-card strong{display:block;font-family:var(--serif);font-size:1.35rem;font-weight:500;line-height:1.1}
+.float-card span{font-size:.76rem;color:var(--ivory-dim)}
+.seal{position:absolute;top:8%;right:0;width:128px;height:128px}
+.seal text{font-size:9.4px;letter-spacing:3.6px;fill:var(--ivory-dim);text-transform:uppercase}
+.seal__spin{transform-origin:50% 50%;animation:spin 22s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.scroll-cue{position:absolute;left:var(--pad);bottom:72px;display:flex;align-items:center;gap:14px;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--ivory-dim)}
+.scroll-cue i{width:1px;height:44px;background:var(--line);position:relative;overflow:hidden}
+.scroll-cue i::after{content:"";position:absolute;left:0;top:-50%;width:100%;height:50%;background:var(--brass);animation:cue 2.2s var(--ease) infinite}
+@keyframes cue{to{top:100%}}
+@media (max-width:980px){
+  .hero__grid{grid-template-columns:1fr}
+  .hero__copy{padding-bottom:0}
+  .hero__media{height:min(70vh,560px);margin-top:20px}
+  .duo{right:auto;left:50%;transform:translateX(-75%)}
+  .float-card{left:0;bottom:4%;max-width:230px;padding:12px 14px}
+  .seal{right:0;width:96px;height:96px}
+  .scroll-cue{display:none}
+}
+
+/* ---------- marquee ---------- */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 0;overflow:hidden;white-space:nowrap}
+.marquee__track{display:inline-flex;gap:60px;will-change:transform}
+.marquee__item{font-family:var(--serif);font-size:clamp(2rem,4.5vw,4rem);font-style:italic;display:inline-flex;align-items:center;gap:60px;color:transparent;-webkit-text-stroke:1px rgba(236,228,214,.55)}
+.marquee__item:nth-child(even){color:var(--ivory);-webkit-text-stroke:0;font-style:normal}
+.marquee__item::after{content:"";width:12px;height:12px;background:var(--brass);transform:rotate(45deg);flex:none}
+
+/* ---------- sections ---------- */
+section{position:relative}
+.section{padding:clamp(100px,14vw,190px) 0}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:clamp(50px,7vw,90px);flex-wrap:wrap}
+.h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,5.6vw,5.2rem);line-height:1;letter-spacing:-.015em;margin-top:22px}
+.section-head p{max-width:400px;color:var(--ivory-dim);font-weight:300}
+
+/* about */
+.about__statement{font-family:var(--serif);font-size:clamp(2rem,4.4vw,4.1rem);line-height:1.15;letter-spacing:-.01em;max-width:1150px;margin-top:34px}
+.about__statement .w{color:rgba(236,228,214,.16);transition:color .2s}
+.no-js .about__statement .w{color:var(--ivory)}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(60px,9vw,120px);border-top:1px solid var(--line)}
+.pillar{padding:40px 36px 10px 0}
+.pillar + .pillar{padding-left:36px;border-left:1px solid var(--line)}
+.pillar__n{font-family:var(--serif);font-style:italic;color:var(--brass);font-size:1.1rem}
+.pillar h3{font-family:var(--serif);font-weight:500;font-size:1.7rem;margin:14px 0 12px;line-height:1.15}
+.pillar p{color:var(--ivory-dim);font-size:.95rem;font-weight:300}
+@media (max-width:860px){.pillars{grid-template-columns:1fr}.pillar,.pillar + .pillar{padding:32px 0;border-left:0;border-bottom:1px solid var(--line)}}
+
+/* areas — stacked cards */
+.areas{background:var(--paper);color:var(--ink)}
+.areas .eyebrow{color:#8a6a35}
+.areas .section-head p{color:rgba(13,14,16,.62)}
+.areas em{color:#8a6a35}
+.stack{display:flex;flex-direction:column;gap:28px}
+.card{position:sticky;top:110px;background:var(--ink);color:var(--ivory);border-radius:28px;padding:clamp(30px,4.5vw,64px);display:grid;grid-template-columns:auto 1fr 1fr;gap:clamp(24px,4vw,70px);min-height:min(520px,72vh);overflow:hidden;transform-origin:center top;box-shadow:0 -20px 60px rgba(13,14,16,.18)}
+.card:nth-child(2){top:130px;background:#16181b}
+.card:nth-child(3){top:150px;background:#1c1e22}
+.card:nth-child(4){top:170px;background:#222429}
+.card__num{font-family:var(--serif);font-size:clamp(3.5rem,7vw,7rem);line-height:.8;color:var(--brass);font-style:italic}
+.card__title{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,4.6vw,4.4rem);line-height:1;letter-spacing:-.01em}
+.card__desc{color:var(--ivory-dim);margin-top:22px;font-weight:300;max-width:380px}
+.card__list{list-style:none;align-self:end}
+.card__list li{padding:16px 0;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:baseline;font-size:.98rem}
+.card__list li::before{content:"";width:6px;height:6px;flex:none;border:1px solid var(--brass);transform:rotate(45deg) translateY(-2px)}
+.card__icon{position:absolute;right:-40px;top:-40px;width:260px;height:260px;opacity:.06;color:var(--ivory)}
+@media (max-width:980px){.card{grid-template-columns:1fr;position:relative;top:0!important;min-height:0}.card__list{align-self:start}}
+
+/* differentials */
+.diffs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.diff{position:relative;border:1px solid var(--line);border-radius:24px;padding:42px 36px 40px;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.02),transparent);transition:border-color .5s}
+.diff::before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(184,149,90,.22),transparent 65%);left:var(--mx,50%);top:var(--my,50%);transform:translate(-50%,-50%);opacity:0;transition:opacity .5s;pointer-events:none}
+.diff:hover{border-color:rgba(184,149,90,.45)}
+.diff:hover::before{opacity:1}
+.diff svg{width:52px;height:52px;color:var(--brass-2)}
+.diff svg .draw{stroke-dasharray:200;stroke-dashoffset:0}
+.diff h3{font-family:var(--serif);font-weight:500;font-size:2rem;margin:40px 0 14px;line-height:1.05}
+.diff p{color:var(--ivory-dim);font-weight:300;font-size:.96rem}
+.diff__tag{position:absolute;top:36px;right:34px;font-size:.66rem;letter-spacing:.28em;color:var(--ivory-dim)}
+@media (max-width:980px){.diffs{grid-template-columns:1fr}}
+
+/* process */
+.process{border-top:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);position:relative}
+.steps__bar{position:absolute;top:0;left:0;height:1px;background:var(--brass);width:100%;transform:scaleX(0);transform-origin:left}
+.step{padding:44px 28px 0 0}
+.step span{font-size:.7rem;letter-spacing:.3em;color:var(--brass)}
+.step h4{font-family:var(--serif);font-weight:500;font-size:1.65rem;margin:16px 0 10px}
+.step p{color:var(--ivory-dim);font-size:.92rem;font-weight:300}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr;gap:10px 24px}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+
+/* reviews */
+.reviews{text-align:center;overflow:hidden}
+.reviews__stars{display:flex;justify-content:center;gap:8px;color:var(--brass-2);margin-bottom:30px}
+.reviews__stars svg{width:22px;height:22px}
+.reviews .h2{max-width:900px;margin:0 auto 26px}
+.reviews p{color:var(--ivory-dim);max-width:520px;margin:0 auto 44px;font-weight:300}
+.reviews__ring{position:absolute;left:50%;top:50%;width:min(1100px,140vw);aspect-ratio:1;border:1px solid var(--line);border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
+.reviews__ring:nth-of-type(2){width:min(800px,110vw)}
+.rv__score{font-family:var(--serif);font-size:1.6rem;font-weight:500;color:var(--brass-2);margin-right:4px}
+.rv-rows{display:flex;flex-direction:column;gap:22px;position:relative;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.rv-row{overflow:hidden}
+.rv-track{display:flex;gap:22px;width:max-content;animation:rvscroll 150s linear infinite}
+.rv-row--rev .rv-track{animation-direction:reverse;animation-duration:165s}
+.rv-rows:hover .rv-track{animation-play-state:paused}
+@keyframes rvscroll{to{transform:translateX(calc(-50% - 11px))}}
+.rv{width:400px;flex:none;text-align:left;display:flex;flex-direction:column;gap:18px;padding:30px 30px 26px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.01));transition:border-color .4s,transform .5s var(--ease),background .4s}
+.rv:hover{border-color:rgba(184,149,90,.5);transform:translateY(-4px);background:rgba(184,149,90,.05)}
+.rv__stars{display:flex;gap:4px;color:var(--brass-2)}
+.rv__stars svg{width:15px;height:15px}
+.rv__text{font-family:var(--serif);font-size:1.22rem;line-height:1.45;color:var(--ivory);flex:1;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;margin:0!important;max-width:none!important;font-weight:400!important}
+.rv__who{display:flex;align-items:center;gap:12px;padding-top:16px;border-top:1px solid var(--line)}
+.rv__av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:rgba(184,149,90,.15);color:var(--brass-2);font-size:.78rem;letter-spacing:.06em;flex:none}
+.rv__who strong{display:block;font-weight:500;font-size:.92rem}
+.rv__who small{display:block;font-size:.72rem;color:var(--ivory-dim)}
+.rv__text--empty{color:var(--ivory-dim);font-style:italic}
+.rv__g{width:20px;height:20px;margin-left:auto;flex:none}
+@media (max-width:560px){.rv{width:300px;padding:24px}.rv__text{font-size:1.08rem}}
+
+/* contact */
+.contact{background:var(--ink-2);border-top:1px solid var(--line)}
+.contact__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px)}
+.contact__big{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,6vw,5.6rem);line-height:.98;letter-spacing:-.015em;margin:24px 0 40px}
+.info{display:flex;flex-direction:column}
+.info a,.info div{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;border-bottom:1px solid var(--line);transition:padding .5s var(--ease),color .3s}
+.info a:hover{padding-left:12px;color:var(--brass-2)}
+.info small{font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--ivory-dim);flex:none}
+.info strong{font-weight:400;text-align:right;font-size:1rem}
+.socials{display:flex;gap:12px;margin-top:34px}
+.socials a{width:50px;height:50px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:background .4s,border-color .4s,color .4s}
+.socials a:hover{background:var(--brass);border-color:var(--brass);color:var(--ink)}
+.socials svg{width:18px;height:18px}
+.form{background:var(--ink);border:1px solid var(--line);border-radius:28px;padding:clamp(28px,4vw,52px)}
+.form h3{font-family:var(--serif);font-weight:500;font-size:2rem;margin-bottom:6px}
+.form > p{color:var(--ivory-dim);font-size:.9rem;margin-bottom:26px;font-weight:300}
+.field{position:relative;margin-top:22px}
+.field input,.field textarea,.field select{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);padding:22px 0 12px;color:var(--ivory);font:inherit;font-size:1rem;outline:none;transition:border-color .4s;border-radius:0;-webkit-appearance:none;appearance:none}
+.field select{cursor:pointer}
+.field select option{background:var(--ink-2);color:var(--ivory)}
+.field textarea{resize:vertical;min-height:110px}
+.field label{position:absolute;left:0;top:22px;color:var(--ivory-dim);font-size:.95rem;pointer-events:none;transition:all .4s var(--ease)}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--brass)}
+.field input:focus + label,.field input:not(:placeholder-shown) + label,
+.field textarea:focus + label,.field textarea:not(:placeholder-shown) + label,
+.field select:focus + label,.field select.filled + label{top:0;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass)}
+.field--select::after{content:"";position:absolute;right:4px;top:30px;width:8px;height:8px;border-right:1px solid var(--ivory-dim);border-bottom:1px solid var(--ivory-dim);transform:rotate(45deg);pointer-events:none}
+.form .btn{margin-top:36px;width:100%;justify-content:center}
+.form__note{font-size:.74rem;color:var(--ivory-dim);margin-top:16px;text-align:center}
+.map{margin-top:clamp(60px,8vw,100px);border-radius:28px;overflow:hidden;height:380px;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(1) invert(.92) contrast(.9) brightness(.95)}
+@media (max-width:980px){.contact__grid{grid-template-columns:1fr}}
+
+/* footer */
+.footer{padding:90px 0 40px;overflow:hidden}
+.footer__big{font-family:var(--serif);font-size:clamp(3.6rem,13.5vw,14rem);line-height:.85;letter-spacing:-.03em;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(236,228,214,.22)}
+.footer__big span{display:inline-block}
+.footer__row{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-top:60px;padding-top:30px;border-top:1px solid var(--line);font-size:.8rem;color:var(--ivory-dim)}
+.footer__row nav{display:flex;gap:26px;flex-wrap:wrap}
+.footer__row a:hover{color:var(--brass-2)}
+
+/* whatsapp float */
+.wa{position:fixed;right:22px;bottom:22px;z-index:95;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 14px 40px rgba(0,0,0,.35);transform:scale(0);transition:transform .6s var(--ease)}
+.wa.is-visible{transform:scale(1)}
+.wa svg{width:28px;height:28px}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid #25d366;animation:waping 2.4s var(--ease) infinite}
+@keyframes waping{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.6);opacity:0}}
+
+/* reveal fallbacks */
+.js [data-reveal]{opacity:0;transform:translateY(40px)}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js [data-reveal]{opacity:1;transform:none}
+  .about__statement .w{color:var(--ivory)}
+}
+</style>
+</head>
+<body class="is-loading">
+<script>document.documentElement.classList.add('js');</script>
+
+<!-- PRELOADER -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <svg class="mono" viewBox="0 0 1380 736" fill-rule="evenodd"><path class="mono-path" pathLength="1" d="M10.7,583.3C10.3,583.0 10.0,474.4 10.0,342.1C10.0,87.0 10.0,86.2 14.6,68.6C20.2,47.1 34.2,29.0 51.6,20.9C56.0,18.8 63.5,16.0 68.1,14.8L76.5,12.5L306.5,12.2C433.0,12.1 537.5,12.2 538.8,12.5C542.9,13.5 542.7,13.8 524.0,33.5C516.4,41.6 461.8,100.4 442.0,122.0C422.0,143.7 367.5,202.5 360.4,210.0C357.0,213.6 344.9,226.6 333.5,239.0C322.0,251.4 290.6,285.3 263.6,314.4C236.6,343.6 205.5,377.1 194.6,388.9C183.7,400.8 171.7,413.6 168.1,417.5C161.2,424.8 105.1,485.3 92.1,499.4C88.0,503.9 82.2,510.2 79.1,513.5C74.0,518.9 27.6,569.0 17.8,579.8C14.1,583.8 12.1,584.8 10.7,583.3Z"/><path class="mono-path" pathLength="1" d="M64.5,718.9C40.8,706.6 24.0,693.4 24.0,687.0C24.0,684.3 31.1,674.4 39.7,665.0C44.0,660.3 56.7,646.1 68.0,633.5C79.2,620.8 94.1,604.4 101.0,597.0C116.8,579.9 122.9,573.3 131.0,564.5C137.5,557.4 146.7,547.7 159.5,534.0C163.4,529.9 171.9,520.6 178.5,513.5C185.0,506.4 195.6,494.9 202.0,488.0C208.4,481.1 234.1,453.2 259.1,426.0C409.4,262.0 493.2,172.6 543.0,123.1C562.5,103.7 583.4,85.7 586.0,86.2C587.3,86.5 587.5,121.1 587.8,402.9C587.9,636.0 587.7,719.6 586.9,720.6C585.9,721.8 543.6,722.0 328.1,722.0L70.5,722.0L64.5,718.9Z"/><path class="mono-path" pathLength="1" d="M649.6,205.8C648.0,98.0 647.7,15.0 649.0,13.5C650.1,12.2 661.4,12.0 741.0,12.0C791.0,12.0 832.5,12.3 833.4,12.6C834.3,12.9 835.0,13.6 835.0,14.0C835.0,14.7 822.4,22.2 806.0,31.2C783.4,43.7 773.8,51.0 753.0,71.9C721.6,103.4 691.7,143.2 681.6,167.0C680.1,170.6 678.5,174.4 678.0,175.5C672.7,187.3 656.0,235.5 656.0,238.9C656.0,240.9 652.3,247.0 651.1,247.0C650.6,247.0 650.0,228.8 649.6,205.8Z"/><path class="mono-path" pathLength="1" d="M651.8,722.9C650.1,722.0 650.0,715.8 650.0,615.5C650.0,556.6 650.4,508.9 650.9,508.6C652.2,507.8 654.6,511.1 655.9,515.5C662.0,535.6 681.2,578.4 692.9,597.9C708.6,624.0 721.9,640.7 744.9,663.2C770.0,687.9 793.3,707.5 809.8,717.9C815.3,721.4 816.0,722.4 813.4,723.4C810.6,724.5 653.6,724.0 651.8,722.9Z"/><path class="mono-path" pathLength="1" d="M988.5,704.5C927.2,699.2 870.4,678.1 824.5,643.6C755.0,591.3 711.2,503.9 703.5,402.0C698.9,341.9 707.1,286.8 728.6,233.8C758.1,161.1 814.8,99.3 882.8,65.8C889.8,62.3 896.9,59.0 898.5,58.3C900.2,57.7 903.3,56.4 905.5,55.5C912.2,52.7 922.9,48.9 927.8,47.6C955.2,40.0 968.7,37.4 991.0,35.4C1057.6,29.5 1118.1,45.2 1175.5,83.3C1202.0,100.9 1233.0,129.2 1252.4,153.5C1261.7,165.1 1264.3,169.0 1275.6,187.9C1295.9,222.0 1313.1,247.9 1321.0,256.3C1327.9,263.7 1335.6,268.0 1341.8,268.0C1348.0,268.0 1354.9,264.1 1358.0,259.0C1362.0,252.4 1363.6,250.6 1364.8,251.4C1366.6,252.5 1366.5,453.9 1364.7,456.4C1363.5,458.1 1362.5,458.1 1352.4,457.1C1329.4,454.8 1298.8,454.0 1221.0,453.8C1113.0,453.5 1106.0,454.3 1098.9,468.2C1094.3,477.2 1092.5,496.7 1095.4,506.3C1098.4,516.2 1106.0,522.2 1120.0,525.6C1126.9,527.3 1132.5,527.5 1187.5,527.5C1248.7,527.6 1252.4,527.8 1267.5,531.6C1279.0,534.6 1284.6,541.9 1283.8,553.0C1283.3,559.7 1280.3,564.5 1265.5,583.0C1224.0,634.5 1171.3,671.6 1111.5,691.4C1074.0,703.9 1032.7,708.2 988.5,704.5Z"/><path class="mono-path" pathLength="1" d="M1211.2,723.4C1210.6,723.1 1210.0,722.5 1210.0,722.1C1210.0,721.7 1214.6,718.3 1220.2,714.4C1251.9,693.1 1268.1,678.3 1300.4,641.5C1333.2,604.1 1344.4,588.4 1360.0,558.2C1362.3,553.7 1364.8,550.0 1365.5,550.0C1369.3,550.0 1368.5,643.8 1364.4,659.5C1362.2,668.2 1352.9,686.7 1346.7,694.7C1337.4,706.8 1324.0,716.4 1311.5,719.9C1309.3,720.5 1301.0,721.4 1293.0,722.0C1275.2,723.1 1213.0,724.2 1211.2,723.4Z"/><path class="mono-path" pathLength="1" d="M1362.3,195.8C1361.7,195.1 1360.0,191.6 1358.4,188.0C1350.1,169.1 1334.8,143.6 1322.7,128.5C1299.0,99.1 1282.6,81.9 1260.5,63.4C1231.9,39.5 1222.7,32.8 1201.8,20.0C1196.9,17.1 1193.0,14.3 1193.0,13.9C1193.0,12.1 1199.7,11.9 1251.1,12.3C1301.3,12.6 1304.9,12.8 1311.5,14.7C1331.1,20.5 1342.5,29.4 1353.3,47.5C1359.2,57.5 1363.2,66.8 1364.9,74.8C1365.6,78.4 1366.0,99.2 1366.0,138.5C1366.0,187.5 1365.8,197.0 1364.6,197.0C1363.9,197.0 1362.8,196.4 1362.3,195.8Z"/></svg>
+    <div class="loader__count"><span id="count">0</span>%</div>
+  </div>
+</div>
+
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container header__row">
+    <a href="#top" class="brand" data-hover>
+      <img class="brand__logo" src="assets/logo.webp" alt="Alberto Gonzalez Advocacia e Assessoria" width="761" height="316">
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#escritorio">Escritório</a>
+      <a href="#areas">Áreas de atuação</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="header__cta">
+      <a class="pill" href="tel:+5513992048824" data-hover><span class="dot"></span>Plantão 24h</a>
+      <button class="burger" id="burger" aria-label="Abrir menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#escritorio">Escritório</a>
+  <a href="#areas">Áreas de atuação</a>
+  <a href="#diferenciais">Diferenciais</a>
+  <a href="#avaliacoes">Avaliações</a>
+  <a href="#contato">Contato</a>
+  <div class="mm-foot">(13) 99204-8824 · Plantão 24h</div>
+</div>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__bg">
+    <div class="hero__scene"></div>
+    <div class="hero__shade"></div>
+    <div class="hero__glow"></div>
+    <svg class="hero__lines" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M-50 700 C 300 520, 600 860, 900 600 S 1400 380, 1500 460"/>
+      <path d="M-50 760 C 320 600, 640 900, 940 660 S 1400 450, 1500 520"/>
+      <path d="M-50 820 C 340 680, 680 940, 980 720 S 1400 520, 1500 590"/>
+    </svg>
+  </div>
+  <div class="container hero__grid">
+    <div class="hero__copy">
+      <span class="eyebrow hero-anim">Advocacia em Santos · SP</span>
+      <h1 class="hero__title">
+        <span class="line-mask"><span>Defesa firme.</span></span>
+        <span class="line-mask"><span>Orientação</span></span>
+        <span class="line-mask"><span><em>clara.</em></span></span>
+      </h1>
+      <p class="hero__lead hero-anim">Atuação em Direito Criminal, Civil, de Família e Sucessões — com atendimento humano, estratégia cuidadosa e plantão todos os dias, a qualquer hora.</p>
+      <div class="hero__actions hero-anim">
+        <a class="btn btn--solid magnetic" href="https://wa.me/5513992048824?text=Ol%C3%A1%2C%20preciso%20de%20orienta%C3%A7%C3%A3o%20para%20o%20meu%20caso." target="_blank" rel="noopener" data-hover>
+          Preciso de orientação para o meu caso
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 8h14M9 2l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--ghost magnetic" href="#areas" data-hover>Áreas de atuação</a>
+      </div>
+    </div>
+    <div class="hero__media">
+      <div class="hero__art" aria-hidden="true"></div>
+      <div class="duo">
+        <img class="portrait" id="heroImg" src="assets/dr-alberto-duo.webp" alt="Dr. Alberto Gonzalez" width="2140" height="1624">
+      </div>
+      <div class="float-card">
+        <div class="float-card__icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        </div>
+        <div><strong>Plantão 24h</strong><span>Atendimento todos os dias, inclusive em delegacias</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue"><i></i>Role para explorar</div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track" id="marquee">
+    <span class="marquee__item">Direito Criminal</span>
+    <span class="marquee__item">Direito Civil</span>
+    <span class="marquee__item">Direito de Família</span>
+    <span class="marquee__item">Sucessões</span>
+    <span class="marquee__item">Direito Criminal</span>
+    <span class="marquee__item">Direito Civil</span>
+    <span class="marquee__item">Direito de Família</span>
+    <span class="marquee__item">Sucessões</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section" id="escritorio">
+  <div class="container">
+    <span class="eyebrow" data-reveal>Nosso escritório</span>
+    <p class="about__statement" id="statement">Buscamos a justiça dentro de tudo aquilo que a lei ampara, esgotando cada possibilidade para que nossos clientes alcancem o melhor desfecho possível — com um trabalho que enaltece a justiça.</p>
+    <div class="pillars">
+      <div class="pillar" data-reveal>
+        <span class="pillar__n">i.</span>
+        <h3>Escuta atenta</h3>
+        <p>Cada caso começa por entender a sua história, seus receios e o que está em jogo para você e sua família.</p>
+      </div>
+      <div class="pillar" data-reveal>
+        <span class="pillar__n">ii.</span>
+        <h3>Estratégia jurídica</h3>
+        <p>Análise técnica de todas as alternativas previstas em lei antes de qualquer passo — judicial ou extrajudicial.</p>
+      </div>
+      <div class="pillar" data-reveal>
+        <span class="pillar__n">iii.</span>
+        <h3>Presença constante</h3>
+        <p>Acompanhamento próximo de audiências e prazos, com comunicação clara em cada etapa do processo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS -->
+<section class="section areas" id="areas">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow" data-reveal>Áreas de atuação</span>
+        <h2 class="h2" data-reveal>Quatro frentes,<br>um mesmo <em>rigor.</em></h2>
+      </div>
+      <p data-reveal>Atuação consultiva e contenciosa, do primeiro atendimento à execução da decisão.</p>
+    </div>
+
+    <div class="stack" id="stack">
+      <article class="card">
+        <span class="card__num">01</span>
+        <div>
+          <h3 class="card__title">Direito<br>Criminal</h3>
+          <p class="card__desc">Atuação imediata desde a fase policial, com defesa técnica em todas as instâncias.</p>
+        </div>
+        <ul class="card__list">
+          <li>Acompanhamento de prisões em delegacias</li>
+          <li>Defesas buscando liberdade ou absolvição</li>
+          <li>Audiências de custódia e criminais</li>
+          <li>Impetração de habeas corpus</li>
+          <li>Atuação na execução da pena</li>
+        </ul>
+        <svg class="card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=".6"><path d="M12 3v18M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0zM8 21h8"/></svg>
+      </article>
+
+      <article class="card">
+        <span class="card__num">02</span>
+        <div>
+          <h3 class="card__title">Direito<br>Civil</h3>
+          <p class="card__desc">Prevenção e solução de conflitos, com foco em segurança jurídica e acordos inteligentes.</p>
+        </div>
+        <ul class="card__list">
+          <li>Propositura de ações cíveis</li>
+          <li>Apresentação de defesas</li>
+          <li>Acompanhamento processual e audiências</li>
+          <li>Propostas de acordo</li>
+          <li>Elaboração e alteração de contratos</li>
+          <li>Pareceres jurídicos</li>
+        </ul>
+        <svg class="card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=".6"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h8"/></svg>
+      </article>
+
+      <article class="card">
+        <span class="card__num">03</span>
+        <div>
+          <h3 class="card__title">Direito de<br>Família</h3>
+          <p class="card__desc">Condução sensível de questões familiares, sempre priorizando o bem-estar de todos os envolvidos.</p>
+        </div>
+        <ul class="card__list">
+          <li>Pensão alimentícia: fixação, revisão, execução e exoneração</li>
+          <li>Pedidos de guarda</li>
+          <li>Regulamentação de visitas</li>
+          <li>Divórcio judicial e extrajudicial, consensual ou litigioso</li>
+          <li>Investigação de paternidade</li>
+        </ul>
+        <svg class="card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=".6"><path d="M3 11l9-7 9 7v10H3z"/><path d="M12 18s-3-1.8-3-4a1.7 1.7 0 0 1 3-1 1.7 1.7 0 0 1 3 1c0 2.2-3 4-3 4z"/></svg>
+      </article>
+
+      <article class="card">
+        <span class="card__num">04</span>
+        <div>
+          <h3 class="card__title">Sucessões</h3>
+          <p class="card__desc">Organização patrimonial e partilhas conduzidas com clareza, agilidade e respeito ao momento da família.</p>
+        </div>
+        <ul class="card__list">
+          <li>Inventários</li>
+          <li>Arrolamento e sobrepartilha, judicial e extrajudicial</li>
+          <li>Abertura de testamento</li>
+          <li>Ações de anulação de testamento ou de partilha</li>
+          <li>Pareceres jurídicos</li>
+        </ul>
+        <svg class="card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=".6"><circle cx="8" cy="15" r="5"/><path d="M11.5 11.5 21 2M17 6l3 3M15 8l2 2"/></svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DIFFERENTIALS -->
+<section class="section" id="diferenciais">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow" data-reveal>Diferenciais</span>
+        <h2 class="h2" data-reveal>Quando você precisa,<br><em>nós estamos.</em></h2>
+      </div>
+      <p data-reveal>Situações jurídicas não escolhem horário. Por isso estruturamos o atendimento para estar disponível quando mais importa.</p>
+    </div>
+    <div class="diffs">
+      <div class="diff" data-reveal>
+        <span class="diff__tag">01</span>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><circle class="draw" cx="24" cy="24" r="19"/><path class="draw" d="M24 13v11l7 5"/></svg>
+        <h3>Plantão<br>24 horas</h3>
+        <p>Atendimento todos os dias, a qualquer hora — inclusive finais de semana e feriados.</p>
+      </div>
+      <div class="diff" data-reveal>
+        <span class="diff__tag">02</span>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><circle class="draw" cx="24" cy="17" r="8"/><path class="draw" d="M9 41c1.5-8 7.5-12 15-12s13.5 4 15 12"/></svg>
+        <h3>Atendimento<br>personalizado</h3>
+        <p>Cada caso é conduzido de perto, com uma estratégia pensada para a realidade de cada cliente.</p>
+      </div>
+      <div class="diff" data-reveal>
+        <span class="diff__tag">03</span>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><rect class="draw" x="6" y="9" width="36" height="24" rx="3"/><path class="draw" d="M17 40h14M24 33v7M18 21l4 4 8-8"/></svg>
+        <h3>Atendimento<br>online</h3>
+        <p>Consultas e acompanhamento do processo à distância, com mais agilidade e comodidade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section process">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow" data-reveal>Como funciona</span>
+        <h2 class="h2" data-reveal>Do primeiro contato<br>à <em>solução.</em></h2>
+      </div>
+    </div>
+    <div class="steps" id="steps">
+      <div class="steps__bar" id="stepsBar"></div>
+      <div class="step" data-reveal><span>ETAPA 01</span><h4>Contato</h4><p>Fale conosco pelo WhatsApp, telefone ou formulário — a qualquer hora.</p></div>
+      <div class="step" data-reveal><span>ETAPA 02</span><h4>Análise do caso</h4><p>Entendemos os fatos, os documentos e as possibilidades previstas em lei.</p></div>
+      <div class="step" data-reveal><span>ETAPA 03</span><h4>Estratégia</h4><p>Apresentamos o caminho jurídico mais adequado, com transparência sobre cada etapa.</p></div>
+      <div class="step" data-reveal><span>ETAPA 04</span><h4>Acompanhamento</h4><p>Atuação e atualização constante até a conclusão do seu caso.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section reviews" id="avaliacoes">
+  <div class="reviews__ring"></div><div class="reviews__ring"></div>
+  <div class="container" style="position:relative">
+    <div class="reviews__stars" data-reveal>
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg>
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg>
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg>
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg>
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg>
+    </div>
+    <span class="eyebrow" data-reveal>O que falam sobre nós</span>
+    <h2 class="h2" data-reveal style="margin-top:22px">A confiança de quem já<br>passou por <em>aqui.</em></h2>
+    <p data-reveal><strong class="rv__score">5,0</strong> de nota média em 37 avaliações de clientes no Google.</p>
+  </div>
+  <div class="rv-rows" data-reveal>
+    <div class="rv-row"><div class="rv-track"><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtME4yLXJnRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Christiano Moraes no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Conheci o Dr. Alberto Gonzales através de amigos que me indicaram um profissional de qualidade. Gostaria de vir aqui e te agradecer pelo serviço contratado, seriedade e comprometimento, o Dr. Alberto Gonzalez conseguiu resolver meus problemas e o mesmo entregou tudo perfeitamente de forma transparente e com agilidade no caso. Obrigado pelas consultas, e mais ainda pelo comprometimento de entender, estudar e ajudar no meu processo. Grato.”</p><div class="rv__who"><span class="rv__av">CM</span><span><strong>Christiano Moraes</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURmbGR5dDl3RRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Vinícius Alves Barboza no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Agradeço imensamente os serviços prestados, profissional muito bem qualificado e sempre muito atento a todos os detalhes, serviço exemplar. Meus parabens pelo comprometimento e qualidade no atendimento!!!”</p><div class="rv__who"><span class="rv__av">VA</span><span><strong>Vinícius Alves Barboza</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNtaU4yWk5BEAE!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Jorge Dias no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Profissional extremamente dedicado e atencioso com seus clientes. Agradeço por toda ajuda que me prestou. Recomendo fortemente o seu excelente trabalho.”</p><div class="rv__who"><span class="rv__av">JD</span><span><strong>Jorge Dias</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUMxa0x2c0NREAE!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Navegador 2 no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Conheci Dr.Alberto no anúncio Facebook, de princípio apareceu como uma dádiva na hora certa no momento certo.Por mais que procure encontrar palavras não as encontro para agradecer esse excelente profissional super recomendo uma coisa é certa você será tratado com respeito dignidade e sem correr o risco de ser enganado e preço justo sem especulação.Uma coisa é certa sem medo de errar já é meu anjo da guarda a muito tempo.Parabens”</p><div class="rv__who"><span class="rv__av">N2</span><span><strong>Navegador 2</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtMEpXRTRBRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Andrea oliveira no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Excelente profissional. Sempre pronto para esclarecer e orienta lo em todas as suas dúvidas. Super recomendo !!”</p><div class="rv__who"><span class="rv__av">AO</span><span><strong>Andrea oliveira</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURmNWFYamdnRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de B. no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Excelente profissionail, me ajudou do princípio até o fim, e obviamente ganhamos a causa, obrigado Alberto Gonzalez Advocacia. Pelo empenho e compromisso com o cliente, estou muito satisfeito!”</p><div class="rv__who"><span class="rv__av">B</span><span><strong>B.</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURmNWJtUzFnRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Bruno Moura no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Profissional totalmente dedicado e objetivo, preço justo, eficiente e excelente no que faz, super recomendo”</p><div class="rv__who"><span class="rv__av">BM</span><span><strong>Bruno Moura</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURmNWFtcW1BRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de DOOM no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Melhor advogado da baixada, resolveu meu problema em 1 semana.”</p><div class="rv__who"><span class="rv__av">D</span><span><strong>DOOM</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtMkk2NDRBRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Wilson Silva no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Excelente advogado ... recomendo a todos que precisarem .”</p><div class="rv__who"><span class="rv__av">WS</span><span><strong>Wilson Silva</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNtME1meVFBEAE!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Anderson Nascinento no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Muito bom super indico seus serviços de confiança.”</p><div class="rv__who"><span class="rv__av">AN</span><span><strong>Anderson Nascinento</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURmMWFYMWhBRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Alana Nascimento no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Excelente atendimento muito comunicativo, ótimo profissional me ajuda muito ...”</p><div class="rv__who"><span class="rv__av">AN</span><span><strong>Alana Nascimento</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtME4yLXJnRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Christiano Moraes no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Conheci o Dr. Alberto Gonzales através de amigos que me indicaram um profissional de qualidade. Gostaria de vir aqui e te agradecer pelo serviço contratado, seriedade e comprometimento, o Dr. Alberto Gonzalez conseguiu resolver meus problemas e o mesmo entregou tudo perfeitamente de forma transparente e com agilidade no caso. Obrigado pelas consultas, e mais ainda pelo comprometimento de entender, estudar e ajudar no meu processo. Grato.”</p><div class="rv__who"><span class="rv__av">CM</span><span><strong>Christiano Moraes</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURmbGR5dDl3RRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Vinícius Alves Barboza no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Agradeço imensamente os serviços prestados, profissional muito bem qualificado e sempre muito atento a todos os detalhes, serviço exemplar. Meus parabens pelo comprometimento e qualidade no atendimento!!!”</p><div class="rv__who"><span class="rv__av">VA</span><span><strong>Vinícius Alves Barboza</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNtaU4yWk5BEAE!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Jorge Dias no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Profissional extremamente dedicado e atencioso com seus clientes. Agradeço por toda ajuda que me prestou. Recomendo fortemente o seu excelente trabalho.”</p><div class="rv__who"><span class="rv__av">JD</span><span><strong>Jorge Dias</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUMxa0x2c0NREAE!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Navegador 2 no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Conheci Dr.Alberto no anúncio Facebook, de princípio apareceu como uma dádiva na hora certa no momento certo.Por mais que procure encontrar palavras não as encontro para agradecer esse excelente profissional super recomendo uma coisa é certa você será tratado com respeito dignidade e sem correr o risco de ser enganado e preço justo sem especulação.Uma coisa é certa sem medo de errar já é meu anjo da guarda a muito tempo.Parabens”</p><div class="rv__who"><span class="rv__av">N2</span><span><strong>Navegador 2</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtMEpXRTRBRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Andrea oliveira no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Excelente profissional. Sempre pronto para esclarecer e orienta lo em todas as suas dúvidas. Super recomendo !!”</p><div class="rv__who"><span class="rv__av">AO</span><span><strong>Andrea oliveira</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURmNWFYamdnRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de B. no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Excelente profissionail, me ajudou do princípio até o fim, e obviamente ganhamos a causa, obrigado Alberto Gonzalez Advocacia. Pelo empenho e compromisso com o cliente, estou muito satisfeito!”</p><div class="rv__who"><span class="rv__av">B</span><span><strong>B.</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURmNWJtUzFnRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Bruno Moura no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Profissional totalmente dedicado e objetivo, preço justo, eficiente e excelente no que faz, super recomendo”</p><div class="rv__who"><span class="rv__av">BM</span><span><strong>Bruno Moura</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURmNWFtcW1BRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de DOOM no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Melhor advogado da baixada, resolveu meu problema em 1 semana.”</p><div class="rv__who"><span class="rv__av">D</span><span><strong>DOOM</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtMkk2NDRBRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Wilson Silva no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Excelente advogado ... recomendo a todos que precisarem .”</p><div class="rv__who"><span class="rv__av">WS</span><span><strong>Wilson Silva</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNtME1meVFBEAE!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Anderson Nascinento no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Muito bom super indico seus serviços de confiança.”</p><div class="rv__who"><span class="rv__av">AN</span><span><strong>Anderson Nascinento</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURmMWFYMWhBRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Alana Nascimento no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Excelente atendimento muito comunicativo, ótimo profissional me ajuda muito ...”</p><div class="rv__who"><span class="rv__av">AN</span><span><strong>Alana Nascimento</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a></div></div>
+    <div class="rv-row rv-row--rev"><div class="rv-track"><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtLTdxc2hnRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Eloane Ferreira no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Ótimo profissional, precisei resolver meu divórcio e foi muito cauteloso, atencioso, explicando todas as questões, me dando todo suporte necessário. Sem contar na agilidade, menos de 1 mês estava com meu divórcio resolvido. Somente agradecer ao Dr Alberto Gonzalez 🙏🏼”</p><div class="rv__who"><span class="rv__av">EF</span><span><strong>Eloane Ferreira</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURmNWVuSFBBEAE!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Marcio De Carvalho Silva no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Uma pessoa de um caráter ímpar e super competente, age dentro do que é pra se fazer e compreende bem as necessidades nossas como clientes, sem dúvidas voltaria a contratar para futuras causas”</p><div class="rv__who"><span class="rv__av">MD</span><span><strong>Marcio De Carvalho Silva</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtLS15dWdBRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Victor Padilha no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Responsabilidade, técnica e resultados que geram confiança. Meu advogado.”</p><div class="rv__who"><span class="rv__av">VP</span><span><strong>Victor Padilha</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtOFBPMjlnRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Marcio Silva no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Agradeço a excelência e a dedicação ao modo que o Dr Alberto Gonzalez executou um excelente trabalho com eficiência profissionalismo e responsabilidade, estou grato por ter um excelente profissional com quem possamos contar.”</p><div class="rv__who"><span class="rv__av">MS</span><span><strong>Marcio Silva</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtc1BiQnhBRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Georges Turnes Abdul Massih no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Ótimo advogado, resolveu minha ação contra o plano de saúde”</p><div class="rv__who"><span class="rv__av">GT</span><span><strong>Georges Turnes Abdul Massih</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNsbDhmQ0tnEAE!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Rosa Maria no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Excelente profissional, preço justo , prestativo, atencioso conhecedor das área que atua.Nao tenho palavras para agradecer o Dr.Alberto posso dizer que foi um anjo em minha vida simples assim.abs (Luiz Roberto)”</p><div class="rv__who"><span class="rv__av">RM</span><span><strong>Rosa Maria</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtaVBxaTlRRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Thais Giraud no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Ótimo advogado criminalista trabalhista e ajuda com qualquer questão do âmbito da advocacia trabalhou super bem no processo de um amigo e trouxe um ótimo resultado ao processo bom profissional”</p><div class="rv__who"><span class="rv__av">TG</span><span><strong>Thais Giraud</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtME1mWTZRRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Andressa Santana no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Advogado maravilhoso e super atencioso!! Está salvando meu caso 👏👏”</p><div class="rv__who"><span class="rv__av">AS</span><span><strong>Andressa Santana</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURmdlpmSk1nEAE!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Secret Storess no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Sem dúvidas um ótimo advogado.”</p><div class="rv__who"><span class="rv__av">SS</span><span><strong>Secret Storess</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNtaU1IOUVREAE!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Adriana Farias no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Excelente profissional. Atende muito rápido. Resultado garantido. Super recomendo”</p><div class="rv__who"><span class="rv__av">AF</span><span><strong>Adriana Farias</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURmbGYzMjVRRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Cleber Valença no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text rv__text--empty">Avaliou o escritório com 5 estrelas.</p><div class="rv__who"><span class="rv__av">CV</span><span><strong>Cleber Valença</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtLTdxc2hnRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Eloane Ferreira no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Ótimo profissional, precisei resolver meu divórcio e foi muito cauteloso, atencioso, explicando todas as questões, me dando todo suporte necessário. Sem contar na agilidade, menos de 1 mês estava com meu divórcio resolvido. Somente agradecer ao Dr Alberto Gonzalez 🙏🏼”</p><div class="rv__who"><span class="rv__av">EF</span><span><strong>Eloane Ferreira</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURmNWVuSFBBEAE!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Marcio De Carvalho Silva no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Uma pessoa de um caráter ímpar e super competente, age dentro do que é pra se fazer e compreende bem as necessidades nossas como clientes, sem dúvidas voltaria a contratar para futuras causas”</p><div class="rv__who"><span class="rv__av">MD</span><span><strong>Marcio De Carvalho Silva</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtLS15dWdBRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Victor Padilha no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Responsabilidade, técnica e resultados que geram confiança. Meu advogado.”</p><div class="rv__who"><span class="rv__av">VP</span><span><strong>Victor Padilha</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtOFBPMjlnRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Marcio Silva no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Agradeço a excelência e a dedicação ao modo que o Dr Alberto Gonzalez executou um excelente trabalho com eficiência profissionalismo e responsabilidade, estou grato por ter um excelente profissional com quem possamos contar.”</p><div class="rv__who"><span class="rv__av">MS</span><span><strong>Marcio Silva</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtc1BiQnhBRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Georges Turnes Abdul Massih no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Ótimo advogado, resolveu minha ação contra o plano de saúde”</p><div class="rv__who"><span class="rv__av">GT</span><span><strong>Georges Turnes Abdul Massih</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNsbDhmQ0tnEAE!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Rosa Maria no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Excelente profissional, preço justo , prestativo, atencioso conhecedor das área que atua.Nao tenho palavras para agradecer o Dr.Alberto posso dizer que foi um anjo em minha vida simples assim.abs (Luiz Roberto)”</p><div class="rv__who"><span class="rv__av">RM</span><span><strong>Rosa Maria</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtaVBxaTlRRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Thais Giraud no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Ótimo advogado criminalista trabalhista e ajuda com qualquer questão do âmbito da advocacia trabalhou super bem no processo de um amigo e trouxe um ótimo resultado ao processo bom profissional”</p><div class="rv__who"><span class="rv__av">TG</span><span><strong>Thais Giraud</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNtME1mWTZRRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Andressa Santana no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Advogado maravilhoso e super atencioso!! Está salvando meu caso 👏👏”</p><div class="rv__who"><span class="rv__av">AS</span><span><strong>Andressa Santana</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURmdlpmSk1nEAE!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Secret Storess no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Sem dúvidas um ótimo advogado.”</p><div class="rv__who"><span class="rv__av">SS</span><span><strong>Secret Storess</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNtaU1IOUVREAE!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Adriana Farias no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text">“Excelente profissional. Atende muito rápido. Resultado garantido. Super recomendo”</p><div class="rv__who"><span class="rv__av">AF</span><span><strong>Adriana Farias</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a><a class="rv" href="https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURmbGYzMjVRRRAB!2m1!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1" target="_blank" rel="noopener" aria-label="Ver avaliação de Cleber Valença no Google"><div class="rv__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div><p class="rv__text rv__text--empty">Avaliou o escritório com 5 estrelas.</p><div class="rv__who"><span class="rv__av">CV</span><span><strong>Cleber Valença</strong><small>Ver no Google ↗</small></span><svg class="rv__g" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.3-4.7 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.1a11 11 0 0 0 0 9.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div></a></div></div>
+  </div>
+  <div class="container" style="position:relative">
+    <a class="btn btn--ghost magnetic" data-reveal data-hover href="https://www.google.com/maps/place/Alberto+Gonzalez+Advocacia/@-23.9359935,-46.3268259,17z/data=!4m8!3m7!1s0x94ce0318672b39ff:0x95f9d773ff9ca7a1!8m2!3d-23.9359935!4d-46.3268259!9m1!1b1" target="_blank" rel="noopener" style="margin-top:56px">
+      Ver todas as avaliações no Google
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 8h14M9 2l6 6-6 6"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contato">
+  <div class="container">
+    <div class="contact__grid">
+      <div>
+        <span class="eyebrow" data-reveal>Contato</span>
+        <h2 class="contact__big" data-reveal>Vamos conversar<br>sobre o seu <em>caso.</em></h2>
+        <div class="info" data-reveal>
+          <a href="https://wa.me/5513992048824" target="_blank" rel="noopener" data-hover><small>WhatsApp</small><strong>(13) 99204-8824</strong></a>
+          <a href="tel:+5513992048824" data-hover><small>Plantão 24h</small><strong>(13) 99204-8824</strong></a>
+          <a href="https://www.google.com/maps/search/?api=1&query=R.+Amador+Bueno,+181,+Centro,+Santos+-+SP" target="_blank" rel="noopener" data-hover><small>Endereço</small><strong>R. Amador Bueno, 181, cj. 11<br>Centro · Santos/SP · 11013-912</strong></a>
+        </div>
+        <div class="socials" data-reveal>
+          <a href="https://instagram.com/albertogonzalezadvocacia" target="_blank" rel="noopener" aria-label="Instagram" data-hover>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>
+          </a>
+          <a href="https://facebook.com/albertogonzalezadvocacia" target="_blank" rel="noopener" aria-label="Facebook" data-hover>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.2C16.7 2.1 15.7 2 14.6 2 12.2 2 10.6 3.4 10.6 6.1V8H8v3.3h2.6V22H14V11.3h2.7l.4-3.3z"/></svg>
+          </a>
+          <a href="https://wa.me/5513992048824" target="_blank" rel="noopener" aria-label="WhatsApp" data-hover>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <form class="form" id="contactForm" data-reveal novalidate>
+        <h3>Fale com o escritório</h3>
+        <p>Preencha e continue a conversa direto no WhatsApp.</p>
+        <div class="field"><input id="fName" type="text" placeholder=" " required autocomplete="name"><label for="fName">Seu nome</label></div>
+        <div class="field"><input id="fPhone" type="tel" placeholder=" " autocomplete="tel"><label for="fPhone">Telefone</label></div>
+        <div class="field field--select">
+          <select id="fArea">
+            <option value="" selected></option>
+            <option>Direito Criminal</option>
+            <option>Direito Civil</option>
+            <option>Direito de Família</option>
+            <option>Sucessões</option>
+            <option>Outro assunto</option>
+          </select>
+          <label for="fArea">Área do seu caso</label>
+        </div>
+        <div class="field"><textarea id="fMsg" placeholder=" "></textarea><label for="fMsg">Conte brevemente o que aconteceu</label></div>
+        <button class="btn btn--solid" type="submit" data-hover>
+          Enviar pelo WhatsApp
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 8h14M9 2l6 6-6 6"/></svg>
+        </button>
+        <p class="form__note">Suas informações são tratadas com sigilo profissional.</p>
+      </form>
+    </div>
+
+    <div class="map" data-reveal>
+      <iframe title="Mapa — Alberto Gonzalez Advocacia" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=R.+Amador+Bueno,+181,+Centro,+Santos+-+SP,+11013-912&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <img src="assets/logo.webp" alt="Alberto Gonzalez Advocacia e Assessoria" width="761" height="316" style="height:84px;width:auto;margin-bottom:56px;opacity:.9">
+    <div class="footer__big" id="footerBig"><span>Alberto Gonzalez</span></div>
+    <div class="footer__row">
+      <span>© <span id="year"></span> Alberto Gonzalez Advocacia · Santos/SP</span>
+      <nav>
+        <a href="#escritorio">Escritório</a>
+        <a href="#areas">Áreas</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="https://verterelabs.com" target="_blank" rel="noopener">Site por Vertere Labs</a>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" id="wa" href="https://wa.me/5513992048824" target="_blank" rel="noopener" aria-label="Falar no WhatsApp" data-hover>
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
+</a>
+
+
+<script src="assets/js/gsap.min.js"></script>
+<script src="assets/js/ScrollTrigger.min.js"></script>
+<script src="assets/js/lenis.min.js"></script>
+<script>
+(function(){
+  const $ = (s,c=document)=>c.querySelector(s);
+  const $$ = (s,c=document)=>[...c.querySelectorAll(s)];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hasGsap = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
+  $('#year').textContent = new Date().getFullYear();
+
+  /* split statement into words */
+  const st = $('#statement');
+  st.innerHTML = st.textContent.trim().split(/\s+/).map(w=>`<span class="w">${w}</span>`).join(' ');
+
+  /* mobile menu */
+  const burger = $('#burger');
+  burger.addEventListener('click',()=>document.body.classList.toggle('menu-open'));
+  $$('#mobileMenu a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('menu-open')));
+
+  /* select label state */
+  const sel = $('#fArea');
+  sel.addEventListener('change',()=>sel.classList.toggle('filled',!!sel.value));
+
+  /* form -> WhatsApp */
+  $('#contactForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const n=$('#fName').value.trim(), p=$('#fPhone').value.trim(), a=sel.value, m=$('#fMsg').value.trim();
+    if(!n){ $('#fName').focus(); return; }
+    let t=`Olá! Meu nome é ${n}.`;
+    if(a) t+=`\nÁrea: ${a}`;
+    if(p) t+=`\nTelefone: ${p}`;
+    if(m) t+=`\n\n${m}`;
+    window.open('https://wa.me/5513992048824?text='+encodeURIComponent(t),'_blank','noopener');
+  });
+
+  /* diff card spotlight */
+  $$('.diff').forEach(c=>c.addEventListener('pointermove',e=>{
+    const r=c.getBoundingClientRect();
+    c.style.setProperty('--mx',(e.clientX-r.left)+'px');
+    c.style.setProperty('--my',(e.clientY-r.top)+'px');
+  }));
+
+  /* header behaviour + wa button */
+  const header=$('#header'), wa=$('#wa'); let lastY=0;
+  function onScroll(y){
+    header.classList.toggle('is-scrolled',y>40);
+    header.classList.toggle('is-hidden',y>lastY && y>500 && !document.body.classList.contains('menu-open'));
+    wa.classList.toggle('is-visible',y>innerHeight*.6);
+    lastY=y;
+  }
+
+  /* ----- fallback without GSAP or reduced motion ----- */
+  if(!hasGsap || reduce){
+    document.documentElement.classList.remove('js');
+    $('#loader').remove(); document.body.classList.remove('is-loading');
+    $$('.about__statement .w').forEach(w=>w.style.color='var(--ivory)');
+    addEventListener('scroll',()=>onScroll(scrollY),{passive:true});
+    // simple CSS marquee
+    const tr=$('#marquee'); let mx=0;
+    if(!reduce)(function m(){mx-=.5; if(-mx>=tr.scrollWidth/2) mx=0; tr.style.transform=`translateX(${mx}px)`; requestAnimationFrame(m)})();
+    return;
+  }
+
+  gsap.registerPlugin(ScrollTrigger);
+
+  /* smooth scroll */
+  let lenis=null;
+  if(window.Lenis){
+    lenis=new Lenis({duration:1.15,easing:t=>Math.min(1,1.001-Math.pow(2,-10*t))});
+    lenis.on('scroll',e=>{ScrollTrigger.update();onScroll(e.scroll)});
+    gsap.ticker.add(t=>lenis.raf(t*1000)); gsap.ticker.lagSmoothing(0);
+    lenis.stop();
+    $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+      const id=a.getAttribute('href'); if(id.length<2) {e.preventDefault();lenis.scrollTo(0);return;}
+      const t=$(id); if(t){e.preventDefault();lenis.scrollTo(t,{offset:-70});}
+    }));
+  } else addEventListener('scroll',()=>onScroll(scrollY),{passive:true});
+
+  /* initial states */
+  gsap.set('.hero__title .line-mask > span',{yPercent:110});
+  gsap.set('.hero-anim',{opacity:0,y:30});
+  gsap.set('.hero__art',{opacity:0,scale:1.08});
+  gsap.set('.portrait',{opacity:0,y:60});
+  gsap.set('.hero__scene',{opacity:0,scale:1.08});
+  gsap.set(['.float-card','.header'],{opacity:0});
+
+  /* preloader */
+  const counter={v:0};
+  const tl=gsap.timeline();
+  tl.to('.loader .mono-path',{strokeDashoffset:0,duration:1.5,stagger:.06,ease:'power1.inOut'},0)
+    .to(counter,{v:100,duration:1.86,ease:'power1.inOut',onUpdate:()=>$('#count').textContent=Math.round(counter.v)},0)
+    .to('.loader .mono-path',{fill:'rgba(236,228,214,1)',duration:.6,ease:'power2.out'},'-=.15')
+    .to('.loader .mono-path',{strokeOpacity:0,duration:.5},'<.1')
+    .to('.loader__inner',{opacity:0,y:-20,duration:.5,ease:'power2.in'},'+=.15')
+    .to('#loader',{yPercent:-100,duration:1,ease:'expo.inOut'})
+    .add(()=>{$('#loader').remove();document.body.classList.remove('is-loading');lenis&&lenis.start()})
+    .to('.header',{opacity:1,duration:.8},'-=.4')
+    .to('.hero__title .line-mask > span',{yPercent:0,duration:1.3,stagger:.12,ease:'expo.out'},'-=.9')
+    .to('.hero-anim',{opacity:1,y:0,duration:1,stagger:.12,ease:'power3.out'},'-=1')
+    .to('.hero__art',{opacity:1,scale:1,duration:2.2,ease:'expo.out'},'-=1.5')
+    .to('.hero__scene',{opacity:.85,scale:1,duration:2.6,ease:'expo.out'},'-=1.8')
+    .to('.portrait',{opacity:1,y:0,duration:1.6,ease:'expo.out'},'-=2.1')
+    .fromTo('.float-card',{opacity:0,x:-30},{opacity:1,x:0,duration:1,ease:'power3.out'},'-=1');
+
+  /* hero parallax */
+  gsap.to('.hero__scene',{yPercent:8,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('.hero__art',{yPercent:10,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('.hero__title',{yPercent:-18,opacity:.25,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('.float-card',{y:-60,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  $$('.hero__lines path').forEach((p,i)=>{
+    const L=p.getTotalLength(); gsap.set(p,{strokeDasharray:L,strokeDashoffset:L});
+    gsap.to(p,{strokeDashoffset:0,duration:3,delay:2.2+i*.25,ease:'power2.inOut'});
+  });
+
+  /* marquee: velocity-reactive */
+  const track=$('#marquee');
+  let mx=0, dir=-1, speed=1;
+  ScrollTrigger.create({onUpdate:self=>{dir=self.direction===1?-1:1; speed=1+Math.min(Math.abs(self.getVelocity())/400,6)}});
+  gsap.ticker.add(()=>{
+    const half=track.scrollWidth/2;
+    mx+=dir*speed*.7; speed+= (1-speed)*.05;
+    if(mx<=-half) mx+=half; if(mx>0) mx-=half;
+    track.style.transform=`translateX(${mx}px)`;
+  });
+
+  /* generic reveals */
+  $$('[data-reveal]').forEach(el=>{
+    gsap.to(el,{opacity:1,y:0,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 88%'}});
+  });
+
+  /* word-by-word statement fill */
+  gsap.to('.about__statement .w',{color:'#ece4d6',stagger:.1,ease:'none',
+    scrollTrigger:{trigger:'#statement',start:'top 80%',end:'bottom 45%',scrub:true}});
+
+  /* stacked cards scale */
+  const mm=gsap.matchMedia();
+  mm.add('(min-width:981px)',()=>{
+    const cards=$$('.card');
+    cards.forEach((c,i)=>{
+      if(i===cards.length-1) return;
+      gsap.to(c,{scale:.92-(cards.length-i)*.012,filter:'brightness(.72)',ease:'none',
+        scrollTrigger:{trigger:cards[i+1],start:'top bottom',end:'top 180px',scrub:true}});
+    });
+  });
+  $$('.card').forEach(c=>{
+    gsap.from(c.querySelectorAll('.card__list li'),{opacity:0,x:30,stagger:.07,duration:.9,ease:'power3.out',scrollTrigger:{trigger:c,start:'top 70%'}});
+    gsap.from(c.querySelector('.card__num'),{yPercent:60,opacity:0,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:c,start:'top 75%'}});
+  });
+
+  /* icons draw */
+  $$('.diff').forEach(d=>{
+    const paths=d.querySelectorAll('.draw');
+    paths.forEach(p=>{const L=p.getTotalLength?p.getTotalLength():200;gsap.set(p,{strokeDasharray:L,strokeDashoffset:L})});
+    gsap.to(paths,{strokeDashoffset:0,duration:1.6,stagger:.2,ease:'power2.inOut',scrollTrigger:{trigger:d,start:'top 80%'}});
+  });
+
+  /* process bar */
+  gsap.to('#stepsBar',{scaleX:1,ease:'none',scrollTrigger:{trigger:'#steps',start:'top 80%',end:'bottom 60%',scrub:true}});
+
+  /* review rings */
+  gsap.fromTo('.reviews__ring',{scale:.6,opacity:0},{scale:1,opacity:1,stagger:.15,ease:'none',scrollTrigger:{trigger:'.reviews',start:'top bottom',end:'center center',scrub:true}});
+
+  /* footer big text */
+  gsap.from('#footerBig span',{xPercent:20,ease:'none',scrollTrigger:{trigger:'.footer',start:'top bottom',end:'bottom bottom',scrub:true}});
+
+  addEventListener('load',()=>ScrollTrigger.refresh());
+})();
+</script>
+</body>
+</html>
